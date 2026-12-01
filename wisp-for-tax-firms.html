@@ -333,6 +333,25 @@ nav.site.open .mobile-drawer{ opacity:1; visibility:visible; transform:none; poi
 .nav-item.open .nav-dropdown{ opacity:1; visibility:visible; transform:translateX(-50%) translateY(0); }
 @media(max-width:900px){ .nav-burger{ display:flex; } }
 @media(min-width:901px){ .mobile-drawer{ display:none; } }
+
+/* Zenphry pass (staging): shared full footer */
+footer.site{ padding:0; }
+.sf-wrap{ max-width:var(--maxw); margin:0 auto; padding:64px 24px 0; }
+.sf-grid{ display:grid; grid-template-columns:1.25fr 0.6fr 1fr 1fr 0.95fr; gap:44px; padding-bottom:56px; border-bottom:1px solid var(--line-on-ink); }
+.sf-mark{ font-family:var(--display); font-size:22px; font-weight:600; color:var(--paper-white); letter-spacing:0.01em; }
+.sf-mark .b{ color:var(--copper-light); }
+.sf-tag{ font-family:var(--mono); font-size:var(--fs-micro); letter-spacing:0.14em; text-transform:uppercase; color:var(--copper-light); margin-top:6px; }
+.sf-desc{ font-size:16px; line-height:1.7; color:#A19E92; max-width:290px; margin-top:20px; }
+.sf-h{ font-family:var(--mono); font-size:var(--fs-micro); letter-spacing:0.12em; text-transform:uppercase; color:var(--muted-on-ink); margin-bottom:22px; }
+.sf-links{ display:flex; flex-direction:column; gap:15px; }
+.sf-links a{ font-size:16px; color:var(--body-on-ink); text-decoration:none; }
+.sf-links a:hover{ color:var(--copper-light); }
+.sf-cred{ font-size:16px; color:var(--body-on-ink); display:block; }
+.sf-bottom{ display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; padding:26px 0 34px; font-size:14px; color:var(--muted-on-ink); }
+.sf-bottom a{ color:var(--muted-on-ink); text-decoration:underline; }
+@media (max-width:980px){ .sf-grid{ grid-template-columns:1fr 1fr; } }
+@media (max-width:560px){ .sf-grid{ grid-template-columns:1fr; } }
+
 </style>
                              
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SRY0L92FTX"></script>
@@ -556,6 +575,7 @@ nav.site.open .mobile-drawer{ opacity:1; visibility:visible; transform:none; poi
   </div>
 </section>
 
+<section class="section tight bg-white"><div class="container"><div class="zp-spec"><div class="zp-row"><div class="zp-k">Duration</div><div class="zp-v">The plan is delivered within ten business days of the fit call.</div></div><div class="zp-row"><div class="zp-k">Your time</div><div class="zp-v">A 30-minute fit call, under an hour on the information pass, and a 30-minute staff walkthrough over the finished plan.</div></div></div><div class="zp-faq"><h3>Questions, answered plainly</h3><div class="zp-q">Do small firms really need a written plan?</div><div class="zp-a">The Safeguards Rule treats a tax preparation practice as a financial institution and requires a written information security program. Where the Rule gives smaller firms a simpler path, the plan takes it and says so.</div><div class="zp-q">What if we already hold a plan?</div><div class="zp-a">The fit call checks it against the Rule. If it already meets the Rule, you hear that there and no fee is taken.</div><div class="zp-q">Does the plan maintain itself?</div><div class="zp-a">No, and the Rule expects it to be maintained. Your first annual review date is scheduled at delivery, before next year&rsquo;s renewal season.</div></div><div class="zp-related"><div class="zp-h">Related reading</div><a href="https://clyvara.io/readiness-self-check">The Readiness Self-Check &rarr;</a><a href="https://clyvara.io/faq">Frequently asked questions &rarr;</a><a href="https://clyvara.io/security-questionnaire-guide">Answering a Customer&rsquo;s Security Questionnaire &rarr;</a></div></div></section>
 <div class="final-cta">
   <div class="container">
     <div class="eyebrow on-ink center">Start Here</div>
@@ -569,9 +589,59 @@ nav.site.open .mobile-drawer{ opacity:1; visibility:visible; transform:none; poi
 </div>
 
 <footer class="site">
-  <div class="footer-inner">
-    <div>&copy; 2026 Clyvara LLC &middot; Dallas&ndash;Fort Worth, Texas</div>
-    <div><a href="https://clyvara.io">clyvara.io</a> &nbsp;&middot;&nbsp; <a href="mailto:Info@clyvara.io">Info@clyvara.io</a> &nbsp;&middot;&nbsp; <a href="https://clyvara.io/faq">FAQ</a> &nbsp;&middot;&nbsp; <a href="https://clyvara.io/privacy-policy">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/rodger-lutalo/" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div class="sf-wrap">
+    <div class="sf-grid">
+      <div>
+        <div class="sf-mark">CLY<span class="b">VARA</span></div>
+        <div class="sf-tag">Cyber Risk &amp; Compliance Advisory</div>
+        <p class="sf-desc">Research-driven cyber risk and compliance advisory for small and mid-sized businesses across Dallas&ndash;Fort Worth.</p>
+      </div>
+      <div>
+        <div class="sf-h">Navigate</div>
+        <div class="sf-links">
+          <a href="https://clyvara.io/#about">About</a>
+          <a href="https://clyvara.io/#shield">SHIELD Framework</a>
+          <a href="https://clyvara.io/#services">Services</a>
+          <a href="https://clyvara.io/#sectors">Sectors</a>
+          <a href="https://clyvara.io/#insights">Insights</a>
+          <a href="https://clyvara.io/#contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="sf-h">Services</div>
+        <div class="sf-links">
+          <a href="https://clyvara.io/#services">Risk &amp; Readiness Assessment</a>
+          <a href="https://clyvara.io/#services">SHIELD Governance Accelerator</a>
+          <a href="https://clyvara.io/#services">SHIELD Incident Readiness</a>
+          <a href="https://clyvara.io/#services">Fractional CISO / SHIELD Defend Retainer</a>
+        </div>
+      </div>
+      <div>
+        <div class="sf-h">Fixed-Fee Services</div>
+        <div class="sf-links">
+          <a href="https://clyvara.io/questionnaire-response">Questionnaire Response</a>
+          <a href="https://clyvara.io/wisp-for-tax-firms">WISP for Tax Firms</a>
+          <a href="https://clyvara.io/tabletop-exercise">Ransomware Tabletop Exercise</a>
+          <a href="https://clyvara.io/texas-sb2610-safe-harbor">Texas SB 2610 Safe-Harbor</a>
+          <a href="https://clyvara.io/ai-readiness-review">AI &amp; Shadow-AI Readiness Review</a>
+          <a href="https://clyvara.io/fill-and-go-worksheet">Fill &amp; Go Governance Worksheet</a>
+        </div>
+      </div>
+      <div>
+        <div class="sf-h">Credentials</div>
+        <span class="sf-cred">DBA</span>
+        <span class="sf-cred" style="margin-top:10px;">MS in Computer Science &amp; Information Systems</span>
+        <span class="sf-cred" style="margin-top:10px;">PMP</span>
+        <div class="sf-h" style="margin-top:26px;">Contact</div>
+        <span class="sf-cred">Info@clyvara.io</span>
+        <span class="sf-cred" style="margin-top:8px;">(810) 228-4345</span>
+        <span class="sf-cred" style="margin-top:8px;"><a href="https://www.linkedin.com/in/rodger-lutalo/" target="_blank" rel="noopener" style="color:var(--body-on-ink); text-decoration:underline;">LinkedIn</a></span>
+      </div>
+    </div>
+    <div class="sf-bottom">
+      <span>&copy; 2026 Clyvara LLC &middot; All rights reserved &middot; <a href="https://clyvara.io/faq">FAQ</a> &middot; <a href="https://clyvara.io/privacy-policy">Privacy Policy</a></span>
+      <span>Dallas&ndash;Fort Worth, Texas</span>
+    </div>
   </div>
 </footer>
 

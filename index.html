@@ -620,6 +620,18 @@ footer{ background:var(--ink); color:var(--muted-on-ink); padding:96px 0 0; }
 #site-nav .nav-links{ gap:14px; }
 #site-nav .nav-links a, #site-nav .nav-menu-btn{ font-size:14px; }
 #site-nav .nav-cta.btn{ padding-left:20px; padding-right:20px; }
+
+/* Zenphry pass (staging): symptom recognition + engagement timing */
+.symp-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:44px; }
+.symp-card{ border:1px solid var(--line); background:var(--paper); padding:30px 28px; display:block; text-decoration:none; transition:border-color 160ms ease, transform 160ms ease; }
+.symp-card:hover{ border-color:var(--copper); transform:translateY(-3px); }
+.symp-card .symp-t{ font-family:var(--display); font-size:1.3rem; font-weight:600; line-height:1.3; color:var(--ink); }
+.symp-card .symp-d{ margin-top:12px; font-size:var(--fs-support); line-height:1.6; color:var(--slate); }
+.symp-card .symp-l{ margin-top:16px; font-family:var(--mono); font-size:var(--fs-micro); letter-spacing:0.12em; text-transform:uppercase; color:var(--copper-deep); }
+@media (max-width:980px){ .symp-grid{ grid-template-columns:1fr 1fr; } }
+@media (max-width:620px){ .symp-grid{ grid-template-columns:1fr; } }
+.timing-head{ margin-top:56px; margin-bottom:6px; }
+
 </style>
 <script type="application/ld+json">
 {
@@ -810,6 +822,26 @@ footer{ background:var(--ink); color:var(--muted-on-ink); padding:96px 0 0; }
     </div>
   </div>
 </section>
+
+<section id="symptoms" class="section bg-white">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Sound Familiar?</div>
+      <h2>Does this sound like your business?</h2>
+      <p>Six situations that bring owners to Clyvara. If one of them is on your desk now, the page behind it is the fastest way to see what the work looks like.</p>
+    </div>
+    <div class="symp-grid reveal">
+      <a class="symp-card" href="https://clyvara.io/questionnaire-response"><div class="symp-t">A customer&rsquo;s security questionnaire is sitting on your desk</div><div class="symp-d">It asks for evidence you know exists, somewhere, in pieces, and the deadline is already close.</div><div class="symp-l">Questionnaire Response &rarr;</div></a>
+      <a class="symp-card" href="https://clyvara.io/cyber-insurance-evidence"><div class="symp-t">Your cyber insurer wants proof at renewal</div><div class="symp-d">The renewal asks what you can show, not what you believe is in place.</div><div class="symp-l">Cyber Insurance, Evidenced &rarr;</div></a>
+      <a class="symp-card" href="https://clyvara.io/fill-and-go-worksheet"><div class="symp-t">Your backups have never been restore-tested</div><div class="symp-d">A backup is a claim. A restore test is the evidence.</div><div class="symp-l">Fill &amp; Go Worksheet &rarr;</div></a>
+      <a class="symp-card" href="https://clyvara.io/tabletop-exercise"><div class="symp-t">You have an incident plan nobody has ever run</div><div class="symp-d">The first time you test the plan should not be during a real incident.</div><div class="symp-l">Tabletop Exercise &rarr;</div></a>
+      <a class="symp-card" href="https://clyvara.io/ai-readiness-review"><div class="symp-t">Your team uses AI tools and nobody can say which, or with what data</div><div class="symp-d">Ungoverned AI accumulates quietly, one helpful tool at a time, until somebody with standing asks.</div><div class="symp-l">AI Readiness Review &rarr;</div></a>
+      <a class="symp-card" href="https://clyvara.io/wisp-for-tax-firms"><div class="symp-t">Renewal season is coming and your firm has no written security plan</div><div class="symp-d">At PTIN renewal, every paid preparer acknowledges the legal duty to create and maintain one.</div><div class="symp-l">WISP for Tax Firms &rarr;</div></a>
+    </div>
+  </div>
+</section>
+
+
 
                     
                                                                      
@@ -1085,6 +1117,21 @@ footer{ background:var(--ink); color:var(--muted-on-ink); padding:96px 0 0; }
       <tr><td>Untested plan &mdash; no documented response plan, or one that has not been tested in over a year</td><td class="st-name">SHIELD Incident Readiness</td></tr>
       <tr><td>Standing leadership &mdash; ongoing leadership from a credentialed principal, without a full-time executive hire</td><td class="st-name">Fractional CISO / SHIELD Defend Retainer</td></tr>
     </table>
+    <div class="timing-head reveal">
+      <div class="eyebrow">Engagement Timing</div>
+      <h3 style="font-family:var(--display); font-size:var(--fs-card-title); margin-top:10px;">How long each engagement runs</h3>
+    </div>
+    <table class="stage-table reveal">
+      <tr><th>Engagement</th><th>Timing</th></tr>
+      <tr><td class="st-name"><a href="https://clyvara.io/questionnaire-response" style="color:inherit;">Questionnaire Response</a></td><td>Delivered within three business days of the triage call</td></tr>
+      <tr><td class="st-name"><a href="https://clyvara.io/wisp-for-tax-firms" style="color:inherit;">WISP for Tax Firms</a></td><td>Plan delivered within ten business days of the fit call</td></tr>
+      <tr><td class="st-name"><a href="https://clyvara.io/tabletop-exercise" style="color:inherit;">Ransomware Tabletop Exercise</a></td><td>About two weeks, end to end</td></tr>
+      <tr><td class="st-name"><a href="https://clyvara.io/ai-readiness-review" style="color:inherit;">AI &amp; Shadow-AI Readiness Review</a></td><td>Findings within ten business days of the intake call</td></tr>
+      <tr><td class="st-name"><a href="https://clyvara.io/pre-sale-cyber-readiness" style="color:inherit;">Pre-Sale Cyber Readiness Review</a></td><td>Built around your sale timetable</td></tr>
+      <tr><td class="st-name"><a href="https://clyvara.io/fill-and-go-worksheet" style="color:inherit;">Fill &amp; Go Governance Worksheet</a></td><td>Delivered within one business day of purchase</td></tr>
+      <tr><td class="st-name">Fractional CISO / SHIELD Defend Retainer</td><td>Monthly, ongoing</td></tr>
+    </table>
+
     <div class="bounds-card reveal">
       <h3>What Clyvara does not do</h3>
       <div class="bounds-grid">

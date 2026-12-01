@@ -603,6 +603,17 @@ footer{ background:var(--ink); color:var(--muted-on-ink); padding:96px 0 0; }
 .stage-table tr:last-child td{ border-bottom:none; }
 .stage-table td.st-name{ font-family:var(--display); font-weight:600; font-size:1.125rem; color:var(--ink); white-space:nowrap; }
 @media(max-width:600px){ .stage-table td.st-name{ white-space:normal; } }
+.case-file-link{ margin-top:18px; font-family:var(--mono); font-size:12.5px; letter-spacing:0.02em; position:relative; z-index:2; }
+.case-file-link a{ color:var(--copper-light); text-decoration:underline; text-underline-offset:3px; }
+.map-intro{ color:var(--body-on-ink); font-size:var(--fs-body); line-height:1.6; max-width:62ch; margin-top:14px; }
+.map-table{ margin-top:34px; }
+.map-table td.map-phases{ font-family:var(--mono); font-size:12.5px; letter-spacing:0.04em; color:var(--copper-deep); white-space:nowrap; }
+@media(max-width:600px){ .map-table td.map-phases{ white-space:normal; } }
+.zp-faq{ max-width:820px; }
+.zp-faq h3{ font-family:var(--display); font-size:var(--fs-card-title); font-weight:600; margin-bottom:26px; }
+.zp-q{ font-weight:600; font-size:var(--fs-body); color:var(--ink); margin-top:24px; }
+.zp-a{ font-size:var(--fs-body); line-height:1.6; color:var(--ink-soft); margin-top:6px; max-width:68ch; }
+.book-note{ font-size:var(--fs-support); line-height:1.6; margin-top:16px; max-width:52ch; }
 .founder-block{ display:grid; grid-template-columns:300px 1fr; gap:48px; align-items:center; background:var(--paper-white); border:1px solid var(--line); box-shadow:0 24px 50px rgba(26,27,25,0.10); padding:var(--card-pad); }
 @media(max-width:820px){ .founder-block{ grid-template-columns:1fr; } }
 .founder-block img{ width:100%; height:auto; display:block; }
@@ -818,6 +829,7 @@ footer{ background:var(--ink); color:var(--muted-on-ink); padding:96px 0 0; }
             <span>clyvara.io</span>
           </div>
         </div>
+        <div class="case-file-link"><a href="/sample-risk-register.pdf">See a sample risk register (PDF) &rarr;</a></div>
       </div>
     </div>
   </div>
@@ -975,7 +987,7 @@ footer{ background:var(--ink); color:var(--muted-on-ink); padding:96px 0 0; }
       <div class="shield-row shield-row-start">
         <div class="shield-letter">S</div>
         <div class="shield-name">Survey <span class="shield-start-badge">Start here</span></div>
-        <div class="shield-desc">A full risk assessment against your actual environment — not a generic checklist. You receive a prioritized, RAG-rated risk register. Every engagement begins here.</div>
+        <div class="shield-desc">A full risk assessment against your actual environment — not a generic checklist. You receive a prioritized, RAG-rated risk register (rated red, amber, green by urgency). Every engagement begins here.</div>
       </div>
       <div class="shield-row">
         <div class="shield-letter">H</div>
@@ -1002,6 +1014,18 @@ footer{ background:var(--ink); color:var(--muted-on-ink); padding:96px 0 0; }
         <div class="shield-name">Defend</div>
         <div class="shield-desc">The SHIELD Defend Retainer — fractional CISO access and incident-readiness support for businesses that want a standing partner, not a one-time project.</div>
       </div>
+    </div>
+
+    <div class="reveal">
+      <div class="eyebrow on-ink" style="margin-top:64px;">Where Each Service Sits</div>
+      <p class="map-intro">Every service runs on the same six phases. What changes is which part of SHIELD the work sits in.</p>
+      <table class="stage-table map-table">
+        <tr><th>Service</th><th>SHIELD phases</th><th>What that means in practice</th></tr>
+        <tr><td class="st-name">Risk &amp; Readiness Assessment</td><td class="map-phases">Survey</td><td>Your risks found, written down, and rated, before anything is fixed.</td></tr>
+        <tr><td class="st-name">SHIELD Governance Accelerator</td><td class="map-phases">Harden · Instruct · Enforce</td><td>The fixes put in the right order, your team trained, and the policies put into force.</td></tr>
+        <tr><td class="st-name">SHIELD Incident Readiness</td><td class="map-phases">Enforce · Defend</td><td>Your incident plan rehearsed, so the people and the decisions hold up on the day.</td></tr>
+        <tr><td class="st-name">Fractional CISO / SHIELD Defend Retainer</td><td class="map-phases">Ledger · Defend</td><td>The register kept current month to month, with a standing partner beside you.</td></tr>
+      </table>
     </div>
 
     <div class="shield-cta">
@@ -1080,6 +1104,7 @@ footer{ background:var(--ink); color:var(--muted-on-ink); padding:96px 0 0; }
         <div class="svc-desc">A full survey of your technical, procedural, and human-layer risk — delivered as a prioritized, RAG-rated risk register you can act on immediately.</div>
         <div class="svc-ideal">Ideal for: businesses that have never had a formal assessment, or need one for a client or insurer.</div>
         <div class="svc-fit">Fit &middot; First assessment</div>
+        <a href="/sample-risk-register.pdf" class="insight-link">See a sample risk register (PDF) &rarr;</a>
       </div>
       <div class="svc-card" style="--i:1">
         <div class="svc-code">02</div>
@@ -1270,7 +1295,31 @@ footer{ background:var(--ink); color:var(--muted-on-ink); padding:96px 0 0; }
         <p class="founder-research">Doctoral research into cybersecurity awareness and training in small and mid-sized enterprises.</p>
         <p class="founder-research" style="margin-top:10px;">He writes about what that research means in practice on <a href="https://medium.com/@rodger.lutalo" target="_blank" rel="noopener" style="color:var(--copper-deep); text-decoration:underline; text-underline-offset:3px;">Medium</a>.</p>
         <p style="margin-top:26px;"><a href="https://cal.com/clyvara/30min" class="btn btn-primary">Book a Risk Conversation</a></p>
+        <p class="book-note">After you book, the time lands on both calendars and a confirmation lands in your inbox. We meet for 30 minutes, and you leave with the three risks we would fix first, in writing, whether or not we work together.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">FAQ</div>
+      <h2>Questions, answered plainly.</h2>
+      <p>The questions owners ask before they book, with the same answers the service pages give.</p>
+    </div>
+    <div class="zp-faq reveal">
+      <div class="zp-q">What happens on the free SHIELD Risk Conversation?</div>
+      <div class="zp-a">Thirty minutes on where your business actually stands. You leave with the three risks we would fix first, in writing, whether or not we work together.</div>
+      <div class="zp-q">What if a service is not the right fit for us?</div>
+      <div class="zp-a">You hear that on the first call, before any fee is due, and the honest route is named instead.</div>
+      <div class="zp-q">Is what we share kept confidential?</div>
+      <div class="zp-a">Yes. What you share is held confidentially and shared only with you. An NDA is available on request.</div>
+      <div class="zp-q">Who does the technical work?</div>
+      <div class="zp-a">Your IT provider. Clyvara is a governance advisory: it directs the order of the work and verifies the result, and your provider makes the technical changes.</div>
+      <div class="zp-q">Does Clyvara certify compliance?</div>
+      <div class="zp-a">No. Clyvara does not certify compliance, and it cannot guarantee any regulator&rsquo;s, insurer&rsquo;s, customer&rsquo;s, or court&rsquo;s decision.</div>
+      <p style="margin-top:30px;"><a href="https://clyvara.io/faq" class="insight-link">More questions, answered on the FAQ page &rarr;</a></p>
     </div>
   </div>
 </section>
@@ -1283,6 +1332,7 @@ footer{ background:var(--ink); color:var(--muted-on-ink); padding:96px 0 0; }
         <h2 style="font-family:var(--display); color:var(--paper-white); font-size:var(--fs-h2); line-height:1.12; margin-top:var(--space-head-gap); letter-spacing:-0.016em;">Book a free SHIELD Risk Conversation.</h2>
         <p style="margin-top:var(--space-head-gap); font-size:var(--fs-body); line-height:1.6; color:var(--body-on-ink); max-width:46ch;">30 minutes, no obligation. I'll talk through where your business actually stands — and whether Clyvara is the right fit before anyone signs anything.</p>
         <p style="margin-top:26px;"><a href="https://cal.com/clyvara/30min" class="btn btn-primary">Book directly on my calendar</a></p>
+        <p class="book-note" style="color:var(--body-on-ink);">After you book, the time lands on both calendars and a confirmation lands in your inbox. We meet for 30 minutes, and you leave with the three risks we would fix first, in writing, whether or not we work together. If you write instead, expect a reply within one business day.</p>
 
         <div class="contact-detail">
           <div class="contact-detail-item">

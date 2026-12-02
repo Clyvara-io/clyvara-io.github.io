@@ -477,7 +477,7 @@ footer.site{ padding:0; }
     gtag('config', 'G-SRY0L92FTX', cfg);
   })();
 </script>
-<script src="/clyvara-analytics.js?v=2" defer></script>
+<script src="/clyvara-analytics.js?v=3" defer></script>
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -766,6 +766,20 @@ footer.site{ padding:0; }
     closeDrawer();
   });
 })();
+</script>
+
+<script>
+/* Book-a-call and email click events, fired by the page's own inline script
+   (moved out of the shared analytics file 2026-12-02; the inline path is the
+   receipt-proven one). */
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  var href = a.href || '';
+  var loc = a.getAttribute('data-cta') || (a.closest('footer') ? 'footer' : (a.closest('nav, #site-nav') ? 'nav' : 'body'));
+  if (href.indexOf('cal.com/clyvara') > -1) gtag('event', 'book_call_click', { cta_location: loc });
+  else if (href.indexOf('mailto:') === 0) gtag('event', 'email_click', { cta_location: loc });
+}, true);
 </script>
 </body>
 </html>

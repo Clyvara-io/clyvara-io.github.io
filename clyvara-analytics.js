@@ -26,11 +26,10 @@
         route_path: a.pathname || ''
       });
     }
-    if (href.indexOf('cal.com/clyvara') > -1) {
-      track('book_call_click', { cta_location: ctaLocation(a) });
-    } else if (href.indexOf('mailto:') === 0) {
-      track('email_click', { cta_location: ctaLocation(a) });
-    } else if (/linkedin\.com/.test(href)) {
+    /* book_call_click and email_click are fired by each page's own inline
+       click listener (moved 2026-12-02, the receipt-proven pattern); they are
+       intentionally not fired here, to avoid double-counting. */
+    if (/linkedin\.com/.test(href)) {
       track('social_click', { platform: 'linkedin', cta_location: ctaLocation(a) });
     } else if (/medium\.com/.test(href)) {
       track('social_click', { platform: 'medium', cta_location: ctaLocation(a) });

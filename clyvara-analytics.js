@@ -37,16 +37,10 @@
     }
   }, true);
 
-  /* 3. Self-check start: first answer selected, once per page load */
-  var sc = document.getElementById('self-check-form');
-  if (sc) {
-    var started = false;
-    sc.addEventListener('change', function () {
-      if (started) return;
-      started = true;
-      track('selfcheck_start');
-    });
-  }
+  /* 3. Self-check start is fired by the self-check page's own inline script
+     (single source, receipt-verified 2026-12-02). It is deliberately not
+     fired here: in live receipt tests this file's start listener did not
+     reach GA4 while the page's inline events did. */
 
   /* 4. Lead-source capture (first page of the visit) */
   var KEY = 'clyvara_src';

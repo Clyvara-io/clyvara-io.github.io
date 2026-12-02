@@ -505,7 +505,7 @@ footer.site{ padding:0; }
     gtag('config', 'G-SRY0L92FTX', cfg);
   })();
 </script>
-<script src="/clyvara-analytics.js" defer></script>
+<script src="/clyvara-analytics.js?v=2" defer></script>
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 {
@@ -989,7 +989,12 @@ footer.site{ padding:0; }
     return n;
   }
 
+  var scStarted = false;
   form.addEventListener('change', function () {
+    if (!scStarted) {
+      scStarted = true;
+      if (typeof gtag === 'function') gtag('event', 'selfcheck_start');
+    }
     progress.textContent = answeredCount() + ' of ' + TOTAL + ' answered';
     cards.forEach(function (card) {
       if (card.querySelector('input[type=radio]:checked')) card.classList.remove('missing');

@@ -781,6 +781,7 @@ footer.site{ padding:0; }
           if (successBox) successBox.hidden = false;
           if (typeof gtag === 'function') {
             gtag('event', 'resource_request', { resource_name: 'shield_guide' });
+            gtag('event', 'generate_lead', { form_id: 'shield_guide' });
           }
         } else {
           return response.json().then(function (data) {

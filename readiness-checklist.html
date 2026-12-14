@@ -758,6 +758,7 @@ footer.site{ padding:0; }
           if (successBox) successBox.hidden = false;
           if (typeof gtag === 'function') {
             gtag('event', 'resource_request', { resource_name: 'readiness_checklist' });
+            gtag('event', 'generate_lead', { form_id: 'readiness_checklist' });
           }
         } else {
           throw new Error('Submission was rejected.');

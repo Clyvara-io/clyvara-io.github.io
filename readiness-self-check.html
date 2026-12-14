@@ -1288,6 +1288,9 @@ footer.site{ padding:0; }
             if (promptVal) gateParams.prompted_by = promptVal;
             gtag('event', 'selfcheck_gate_submit', gateParams);
           }
+          if (typeof gtag === 'function') {
+            gtag('event', 'generate_lead', { form_id: 'selfcheck_gate' });
+          }
           var route = pickRoute(orgVal, promptVal, window.CLYVARA_SELFCHECK ? window.CLYVARA_SELFCHECK.band : '');
           var ns = document.getElementById('next-step');
           if (route && ns) {

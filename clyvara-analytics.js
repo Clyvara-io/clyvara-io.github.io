@@ -33,6 +33,8 @@
       track('social_click', { platform: 'linkedin', cta_location: ctaLocation(a) });
     } else if (/medium\.com/.test(href)) {
       track('social_click', { platform: 'medium', cta_location: ctaLocation(a) });
+    } else if (/facebook\.com/.test(href)) {
+      track('social_click', { platform: 'facebook', cta_location: ctaLocation(a) });
     }
   }, true);
 

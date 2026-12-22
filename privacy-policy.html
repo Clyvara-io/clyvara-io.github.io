@@ -710,6 +710,7 @@ document.addEventListener('click', function (e) {
   var loc = a.getAttribute('data-cta') || (a.closest('footer') ? 'footer' : (a.closest('nav, #site-nav') ? 'nav' : 'body'));
   if (href.indexOf('cal.com/clyvara') > -1) gtag('event', 'book_call_click', { cta_location: loc });
   else if (href.indexOf('mailto:') === 0) gtag('event', 'email_click', { cta_location: loc });
+  else if (href.indexOf('tel:') === 0) gtag('event', 'phone_click', { cta_location: loc });
 }, true);
 </script>
 </body>
